@@ -78,8 +78,8 @@ nav a:hover {
 }
 
 .edu-card {
-    background: var(--card);
-    border: 1px solid var(--border);
+    background: #2c221d;
+    border: 1px solid #333;
     border-radius: 16px;
     padding: 22px 24px;
     margin-bottom: 14px;
@@ -88,14 +88,11 @@ nav a:hover {
     transition: border-color 0.2s;
 }
 
-.edu-card:hover { 
-    border-color: var(--accent); 
-}
 
 .edu-card .tag {
     font-size: 0.72rem;
     font-weight: 600;
-    color: var(--accent);
+    color: #52b788;
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 6px;
@@ -104,14 +101,14 @@ nav a:hover {
 .edu-card h4 {
     font-family: 'Syne', sans-serif;
     font-weight: 700;
-    color: var(--white);
+    color: white;
     font-size: 0.95rem;
     margin-bottom: 4px;
 }
 
 .edu-card p { 
     font-size: 0.82rem; 
-    color: var(--muted); 
+    color: #a0a0a0; 
 }
 
 .edu-card .score {
@@ -120,7 +117,7 @@ nav a:hover {
     font-family: 'Syne', sans-serif;
     font-size: 1.3rem;
     font-weight: 800;
-    color: var(--accent3);
+    color: #52b788;
 }
 
 section {
@@ -244,22 +241,4 @@ footer {
     transition: background-color 0.2s ease;
 }
 
-.submit-btn:hover {
-    background-color: #e2bebe;
-}
 
-@media(max-width:768px){
-    nav {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .hero h1 {
-        font-size: 2rem;
-    }
-}
